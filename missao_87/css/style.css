@@ -1,0 +1,75 @@
+.texto-importante {
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.botao {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.grande {
+    font-size: 25px;
+    padding: 15px 30px;
+    background-color: #049541;
+}
+
+.grande:hover {
+    background-color: #075b15c9;
+}
+
+.pequeno {
+    font-size: 12px;
+    padding: 5px 10px;
+    background-color: #b0510d;
+}
+
+.pequeno:hover {
+    background-color: #bb5409c9;
+}
+
+.ativo {
+    border: 1px solid #224a06;
+}
+
+#menu-principal {
+    background-color: #eae3a7;
+    padding: 15px;
+}
+
+ .container {
+    background-color: #e41313;
+ }
+
+ .centro {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%; 
+    height: 100px;
+    text-align: center;
+    background-color: #5528f7;
+ }
+
+.centro2 {
+    display: grid;
+    place-items: center;
+    height: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    background-color: #f7e328;
+}
+
+.centro3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #fc3f7b;
+}

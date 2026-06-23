@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Meu site estruturado</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+            <!-- Cabeçalho da página: Onde geralmente colocamos o logo e o menu de navegação. -->
+            <header>
+                
+                <div class="logo">
+                    <h1>Dev<span class="destaque">Site</span></h1>
+                </div>
+                <!-- Bloco de navegação - menus-->
+                <nav>
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#portfolio">Portfólio</a>
+                </nav>
+            </header>
+
+            <!-- Seção principal: Onde colocamos o conteúdo mais importante da página. --> 
+            <main>
+
+                <!-- Seção 1: SOBRE -->
+                <section id="sobre">
+                    <h2>Sobre Nós</h2>
+                     <p>Criamos soluções digitais incríveis para destacar o seu negócio no mercado atual. Nosso foco é performance e design moderno. Nós acreditamos que uma presença online forte é essencial para o sucesso de qualquer empresa. Nossa missão é ajudar você a alcançar seus objetivos no ambiente digital com soluções personalizadas e eficientes, sempre com excelência. </p>
+                </section>
+
+                <!-- Seção 2: SERVIÇOS -->
+                <section id="servicos">
+                    <h2>Nossos Serviços</h2>
+                    <!-- Conteiner de serviços -->
+                    <div class="divona-servicos">
+                        <!-- Cartão de serviço 1 -->
+                        <div class="divinha-servico">
+                            <h3>Desenvolvimento Web</h3>
+                            <p>Construímos sites responsivos e modernos para destacar sua presença online.</p>
+                        </div>
+                        <!-- Cartão de serviço 2 -->
+                        <div class="divinha-servico">
+                            <h3>Web Design</h3>
+                            <p>Criação de interfaces visuais atraentes, modernas e totalmente intuitivas para o usuário.</p>
+                        </div>
+                        <!-- Cartão de serviço 3 -->
+                        <div class="divinha-servico">
+                            <h3>SEO</h3>
+                            <p>Otimização para mecanismos de busca, garantindo que seu site seja encontrado facilmente pelos clientes.</p>
+                        </div>
+                        <!-- Cartão de serviço 4 -->
+                        <div class="divinha-servico">   
+                            <h3>Marketing Digital</h3>
+                            <p>Estratégias de marketing digital para aumentar a visibilidade e o engajamento do seu negócio online.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 3: PORTFÓLIO -->
+
+                <!-- Seção 4: CONTATO -->
+                 <section id="contato">
+                    <h2>Contato</h2>
+                    <form action="#" method="post" id="formContato">
+                        <!-- <label for="nome">Nome:</label> -->
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                        <!-- <label for="email">Email:</label> -->
+                        <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+                        <!-- <label for="telefone">Telefone:</label> -->
+                        <input type="tel" id="telefone" name="telefone" placeholder="Digite seu telefone" required>
+                        <!-- <label for="mensagem">Mensagem:</label> -->
+                        <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+                    </form>
+
+                    <div class="botoes">
+                        <button type="reset" value="Limpar dados" id="btnLimpar">Limpar Formulário</button>
+                        <button type="submit" value="Enviar dados" id="btnEnviar">Enviar Mensagem</button>
+                    </div>
+                    <p id="mensagem"></p>
+
+                </section>
+
+            </main>
+
+            <!-- Rodapé da página -->
+            <footer>
+                <p>&copy; 2023 DevSite. Todos os direitos reservados.</p>
+            </footer>
+
+            <script src="js/script.js"></script>
+
+        </body>
+        
+</html>

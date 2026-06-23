@@ -1,0 +1,162 @@
+table {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-collapse: collapse;  /* junta as bordas da tabela */
+    background-color: rgb(203, 213, 255); /* cor de fundo da tabela */
+}
+th, td {
+    border: 1px solid black; /* aplica a borda da tabela */
+    text-align: center; /* alinha o texto ao centro */
+    padding: 10px;  /* aplica espaçamento interno */
+}
+
+th {
+    background-color: rgb(109, 116, 171);
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+body {
+    background-color: rgb(238, 230, 236);
+}
+
+ul, ol {
+    color: #007bff;
+    border: 2px solid #007bff;
+    width: fit-content;
+}
+
+
+.gradiente {
+    -webkit-mask-image: linear-gradient(to right, transparent 8%, rgb(0, 0, 0) 100%);
+    clip-path: inset(120px 150px);
+}
+
+.banner {
+    /* Define a imagem de fundo */
+    background-image: url('caminho-para-sua-imagem.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Faz o banner ocupar toda a largura da tela */
+    width: 100%;
+    min-height: 450px; 
+    
+    /* Centraliza o conteúdo vertical e horizontalmente */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Efeito de sobreposição escuro para destacar o texto */
+    position: relative;
+}
+
+/* Camada escura por cima da imagem */
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* 50% de opacidade preta */
+    z-index: 1;
+}
+
+.banner-conteudo {
+    /* Garante que o texto fique por cima da camada escura */
+    z-index: 2;
+    text-align: center;
+    color: #ffffff;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.banner-conteudo h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.banner-conteudo p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn-cta {
+    background-color: #ff6b6b;
+    color: #ffffff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cta:hover {
+    background-color: #e65252;
+}
+
+
+
+
+
+
+
+
+
+.carousel-container {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-slide {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.carousel-slide img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Setas */
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 16px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* Bolinhas */
+.carousel-indicators {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: white;
+}
+

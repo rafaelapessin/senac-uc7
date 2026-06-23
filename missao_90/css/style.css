@@ -1,0 +1,115 @@
+/* seletor universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* para separar o título e a navegação */
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none; /* remove o sublinhado */
+    margin-left: 35px;
+    font-weight: bold; /* deixa os links em negrito */
+}
+
+nav a:hover {
+    color: #e94560;
+}
+
+.destaque {
+    color: #e94560;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1200px; /*limita a largura do conteúdo */
+    margin: 0 auto;
+}
+
+section h2 {
+    margin-bottom: 20px; /*espaçamento entre o título e o conteúdo */
+    color: #515159;
+
+}
+
+.divona-servicos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* cria 4 colunas de largura igual */
+    gap: 20px;
+    flex-wrap: wrap; /* para permitir que os itens quebrem para a próxima linha em telas menores */
+}
+
+.divinha-servico {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
+    min-width: 250px; /* garante que cada serviço tenha uma largura mínima */
+}
+
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column; /* empilha os elementos do formulário em coluna */
+    gap: 15px; /* adiciona um espaço entre os elementos */
+}
+
+input, textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    min-height:120px; /* aumenta a altura do campo de mensagem */
+    resize: vertical; /* permite que o usuário redimensione a altura do textarea */
+}
+
+.botoes {
+    display: flex;
+    gap: 10px; /* espaço entre os botões */
+    padding-top: 20px; /* espaço acima dos botões */
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnLimpar {
+    background-color: #ed2323;
+}
+
+#btnEnviar {
+    background-color: #099f2c;
+}
+
+footer {
+    background-color: #1a1a2e;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}

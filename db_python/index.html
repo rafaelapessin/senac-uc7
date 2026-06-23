@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSite</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+        <div class="logo">
+            <h1>Dev<span class="destaque">Site</span></h1>
+        </div>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- SOBRE -->
+        <section id="sobre">
+
+            <h2>Quem Somos</h2>
+
+            <p>Criamos soluções digitais incríveis para destacar o seu negócio no mercado atual. Nosso foco é performance e design moderno. Nós acreditamos que uma presença online forte é essencial para o sucesso de qualquer empresa. Nossa missão é ajudar você a alcançar seus objetivos no ambiente digital com soluções personalizadas e eficientes, sempre com excelência. </p>
+
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos">
+
+            <h2>Nossos Serviços</h2>
+
+            <div class="container-servicos">
+
+                <div class="card">
+                    <h3>Web Design</h3>
+                    <p>Criação de interfaces modernas e responsivas.</p>
+                </div>
+
+                <div class="card">
+                    <h3>SEO</h3>
+                    <p>Otimização para mecanismos de busca.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Criação de sistemas e sites personalizados.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Marketing Digital</h3>
+                    <p>Estratégias para aumentar sua presença online.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PORTFÓLIO -->
+        <section id="portfolio">
+
+            <h2>Portfólio</h2>
+
+            <div class="container-portfolio">
+
+                <div class="projeto">
+                    <div class="imagem">Projeto 1</div>
+                    <div class="descricao">
+                        <h3>Loja Virtual</h3>
+                        <p>Desenvolvimento de e-commerce responsivo.</p>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <div class="imagem">Projeto 2</div>
+                    <div class="descricao">
+                        <h3>Sistema Empresarial</h3>
+                        <p>Sistema de gestão para empresas.</p>
+                    </div>
+                </div>
+
+                <div class="projeto">
+                    <div class="imagem">Projeto 3</div>
+                    <div class="descricao">
+                        <h3>Landing Page</h3>
+                        <p>Página voltada para marketing digital.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+
+            <h2>Contato</h2>
+
+            <form id="formContato">
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="whatsapp"
+                    placeholder="Digite seu WhatsApp (apenas números)"
+                    inputmode="numeric"
+                    required
+                >
+
+                <textarea
+                    id="mensagemTexto"
+                    placeholder="Digite sua mensagem"
+                    required
+                ></textarea>
+
+                <div class="botoes">
+
+                    <button
+                        type="button"
+                        id="btnLimpar">
+                        Limpar
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="btnEnviar">
+                        Enviar
+                    </button>
+
+                </div>
+
+                <p id="mensagem"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 DevSite. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
