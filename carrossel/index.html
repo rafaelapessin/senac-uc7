@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel de Imagens Moderno</title>
+    <!-- Importação do arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="carrossel-container">
+        <!-- Botão Voltar -->
+        <button class="botao-nav" id="prev" aria-label="Imagem anterior">◀</button>
+        
+        <!-- Área das Imagens -->
+        <div class="imagens-slide">
+            <img src="https://cdn.pixabay.com/photo/2026/06/16/07/54/07-54-42-997_1280.jpg" alt="Imagem 1" class="ativa">
+            <img src="https://cdn.pixabay.com/photo/2025/06/26/09/53/australian-pelican-9681595_1280.jpg" alt="Imagem 2">
+            <img src="https://cdn.pixabay.com/photo/2025/07/16/05/16/moose-9717082_1280.jpg" alt="Imagem 3">
+        </div>
+        
+        <!-- Botão Avançar -->
+        <button class="botao-nav" id="next" aria-label="Próxima imagem">▶</button>
+
+        <!-- Elemento das bolinhas indicadoras -->
+        <div class="indicadores" id="indicadores"></div>
+    </div>
+
+    <!-- Importação do arquivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
